@@ -8,7 +8,7 @@ import numpy as np
 import faiss
 from pydantic import BaseModel
 load_dotenv()
-client = OpenAI()
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 from groq import Groq
 from fastapi import FastAPI
 
