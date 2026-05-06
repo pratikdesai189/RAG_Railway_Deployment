@@ -1,0 +1,10 @@
+langchain_community
+langchain
+openai
+python-dotenv
+pypdf
+faiss-cpu
+groq
+uvicorn
+fastapi
+pydantic
